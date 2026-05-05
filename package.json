@@ -1,0 +1,13 @@
+{
+  "name": "max-power-udp-api",
+  "version": "1.0.0",
+  "description": "Maximum Power UDP Flood API",
+  "main": "powerful_udp_api.js",
+  "scripts": {
+    "start": "node powerful_udp_api.js",
+    "dev": "nodemon powerful_udp_api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
